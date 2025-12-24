@@ -94,7 +94,7 @@
     "jose": "5.9.6",
     "ky": "1.7.5",
     "next": "15.1.7",
-    "next-auth": "4.24.11",
+    "next-auth": "4.24.12",
     "next-connect": "1.0.0",
     "next-i18next": "15.4.2",
     "next-secure-headers": "2.2.0",
